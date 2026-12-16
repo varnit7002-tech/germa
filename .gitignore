@@ -1,0 +1,8 @@
+gemara/
+go-gemara/
+gemara-python/
+website/
+.venv/
+bin-check
+json/
+snippets/

@@ -1,0 +1,58 @@
+== env
+Thu Dec 17 02:16:33 IST 2026
+go version go1.27.5 darwin/arm64
+Darwin arm64
+== spec 14a8b1c (v1.6.0) | sdk 9087e9e (v0.13.0)
+13:SPECVERSION := v1.5.0
+== artifacts: every YAML in gemara v1.6.0 test/ + examples/ (valid AND negative fixtures; see paths)
+(cue not installed: brew install cue-lang/tap/cue  to also mark which fixtures are valid)
+== go-gemara v0.13.0 Load
+OK      gemara/examples/ai-agent/ai-agent-capability-catalog.yaml  (CapabilityCatalog)
+OK      gemara/examples/ai-agent/atr-categories-to-capabilities-mapping.yaml  (MappingDocument)
+OK      gemara/test/test-data/bad-audit-log-evidence-neither.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log-invalid-digest.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log-undeclared-criteria.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log-uri-no-scheme.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log-url-invalid-scheme.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log-url-no-scheme.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-audit-log.yaml  (AuditLog)
+OK      gemara/test/test-data/bad-capability-invalid-group.yaml  (CapabilityCatalog)
+OK      gemara/test/test-data/bad-control-invalid-group.yaml  (ControlCatalog)
+OK      gemara/test/test-data/bad-enforcement-clear-failed.yaml  (EnforcementLog)
+FAIL    gemara/test/test-data/bad-enforcement-log.yaml  (EnforcementLog)  error decoding YAML: invalid Disposition: "Enforcedd" (valid: Clear, Enforced, Tolerated, Undetermined)
+OK      gemara/test/test-data/bad-enforcement-missing-log.yaml  (EnforcementLog)
+OK      gemara/test/test-data/bad-evaluation-log-missing-start.yaml  (EvaluationLog)
+OK      gemara/test/test-data/bad-lexicon-duplicate-term-id.yaml  (Lexicon)
+OK      gemara/test/test-data/bad-lifecycle.yaml  (GuidanceCatalog)
+OK      gemara/test/test-data/bad-mapping-document.yaml  (MappingDocument)
+OK      gemara/test/test-data/bad-mapping-no-target.yaml  (MappingDocument)
+OK      gemara/test/test-data/bad-no-groups.yaml  (ControlCatalog)
+OK      gemara/test/test-data/bad-principle-invalid-group.yaml  (PrincipleCatalog)
+OK      gemara/test/test-data/bad-risk-catalog-duplicate-rank.yaml  (RiskCatalog)
+OK      gemara/test/test-data/bad-threat-invalid-group.yaml  (ThreatCatalog)
+NOTYPE  gemara/test/test-data/bad.yaml  metadata.type="" has no go-gemara type
+OK      gemara/test/test-data/good-aigf-nist-mapping.yaml  (MappingDocument)
+OK      gemara/test/test-data/good-aigf-principles.yaml  (PrincipleCatalog)
+OK      gemara/test/test-data/good-aigf-vectors.yaml  (VectorCatalog)
+OK      gemara/test/test-data/good-aigf.yaml  (GuidanceCatalog)
+OK      gemara/test/test-data/good-audit-log-coordinate-and-entry-id.yaml  (AuditLog)
+OK      gemara/test/test-data/good-audit-log.yaml  (AuditLog)
+OK      gemara/test/test-data/good-capability-catalog.yaml  (CapabilityCatalog)
+OK      gemara/test/test-data/good-ccc.yaml  (ControlCatalog)
+OK      gemara/test/test-data/good-enforcement-log.yaml  (EnforcementLog)
+LOSSY   gemara/test/test-data/good-evaluation-log-unstarted.yaml  (EvaluationLog)  1 field(s) dropped: .evaluations[0].assessment-logs[0].steps-executed
+OK      gemara/test/test-data/good-lexicon.yaml  (Lexicon)
+OK      gemara/test/test-data/good-lifecycle.yaml  (ControlCatalog)
+OK      gemara/test/test-data/good-mapping-document.yaml  (MappingDocument)
+OK      gemara/test/test-data/good-osps.yml  (ControlCatalog)
+OK      gemara/test/test-data/good-policy.yaml  (Policy)
+OK      gemara/test/test-data/good-risk-catalog.yaml  (RiskCatalog)
+OK      gemara/test/test-data/good-security-policy.yml  (Policy)
+OK      gemara/test/test-data/good-threat-catalog.yaml  (ThreatCatalog)
+OK      gemara/test/test-data/good-vector-owasp-mapping.yaml  (MappingDocument)
+OK      gemara/test/test-data/nested-empty.yaml  (ControlCatalog)
+OK      gemara/test/test-data/nested-good-ccc.yaml  (ControlCatalog)
+LOSSY   gemara/test/test-data/pvtr-baseline-scan.yaml  (EvaluationLog)  33 field(s) dropped: .evaluations[12].assessment-logs[0].steps-executed, .evaluations[13].assessment-logs[0].steps-executed, .evaluations[14].assessment-logs[0].steps-executed, .evaluations[15].assessment-logs[0].steps-executed, .evaluations[16].assessment-logs[0].steps-executed, .evaluations[16].assessment-logs[1].steps-executed, .evaluations[18].assessment-logs[1].steps-executed, .evaluations[19].assessment-logs[0].steps-executed, .evaluations[20].assessment-logs[0].steps-executed, .evaluations[24].assessment-logs[1].steps-executed, .evaluations[25].assessment-logs[0].steps-executed, .evaluations[28].assessment-logs[0].steps-executed, .evaluations[28].assessment-logs[1].steps-executed, .evaluations[28].assessment-logs[2].steps-executed, .evaluations[29].assessment-logs[0].steps-executed, .evaluations[30].assessment-logs[0].steps-executed, .evaluations[31].assessment-logs[0].steps-executed, .evaluations[32].assessment-logs[0].steps-executed, .evaluations[32].assessment-logs[1].steps-executed, .evaluations[33].assessment-logs[0].steps-executed, .evaluations[35].assessment-logs[0].steps-executed, .evaluations[36].assessment-logs[0].steps-executed, .evaluations[36].assessment-logs[1].steps-executed, .evaluations[37].assessment-logs[0].steps-executed, .evaluations[37].assessment-logs[1].steps-executed, .evaluations[37].assessment-logs[2].steps-executed, .evaluations[38].assessment-logs[0].steps-executed, .evaluations[38].assessment-logs[1].steps-executed, .evaluations[3].assessment-logs[0].steps-executed, .evaluations[5].assessment-logs[0].steps-executed, .evaluations[7].assessment-logs[0].steps-executed, .evaluations[8].assessment-logs[0].steps-executed, .evaluations[9].assessment-logs[0].steps-executed
+
+SUMMARY ok=42 lossy=2 fail=1 skipped=1
+== log: logs/run-20261217-021633.log

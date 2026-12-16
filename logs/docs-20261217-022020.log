@@ -1,0 +1,49 @@
+Thu Dec 17 02:20:20 IST 2026
+cue version v0.18.1
+== website e6c8195 | spec v1
+14 full-document snippets
+== cue vet each tutorial document against spec v1.6.0
+VALID   how-to/guidance-catalog/index.md:57  (GuidanceCatalog, says gemara-version 1.6.0)
+VALID   how-to/guidance-catalog/index.md:174  (GuidanceCatalog, says gemara-version 1.6.0)
+VALID   how-to/control-catalog/index.md:50  (ControlCatalog, says gemara-version 1.6.0)
+VALID   how-to/control-catalog/index.md:226  (ControlCatalog, says gemara-version 1.6.0)
+VALID   how-to/threat-assessment/index.md:52  (CapabilityCatalog, says gemara-version 1.6.0)
+VALID   how-to/threat-assessment/index.md:192  (CapabilityCatalog, says gemara-version 1.6.0)
+VALID   how-to/threat-assessment/index.md:233  (ThreatCatalog, says gemara-version 1.6.0)
+VALID   how-to/risk-catalog/index.md:35  (RiskCatalog, says gemara-version 1.6.0)
+VALID   how-to/risk-catalog/index.md:165  (RiskCatalog, says gemara-version v1.6.0)
+INVALID how-to/mapping-document/index.md:57  (MappingDocument, says gemara-version 1.6.0)
+        "source-reference"."entry-type": incomplete value "Guideline" | "Statement" | "Control" | "AssessmentRequirement" | "Capability" | "Threat" | "Risk" | "Vector" | "Principle":
+            ./mappingdocument.cue:20:22
+            ./mappingdocument.cue:39:16
+            ./mappingdocument.cue:110:13
+        "source-reference"."reference-id": incomplete value string:
+            ./mapping_inline.cue:32:18
+            ./mappingdocument.cue:20:22
+        #_MappingStrict: unresolved disjunction "implements" | "implemented-by" | "supports" | "supported-by" | "equivalent" | "subsumes" | "no-match" | "relates-to" (type string):
+            ./mappingdocument.cue:47:5
+VALID   how-to/mapping-document/index.md:154  (MappingDocument, says gemara-version v1.6.0)
+INVALID how-to/policy/index.md:33  (Policy, says gemara-version 1.6.0)
+        contacts.responsible.0.name: incomplete value string:
+            ./entities.cue:57:8
+            ./entities.cue:75:16
+            ./policy.cue:14:26
+VALID   how-to/policy/index.md:259  (Policy, says gemara-version 1.6.0)
+VALID   tutorials/first-control-catalog/index.md:39  (ControlCatalog, says gemara-version 1.6.0)
+
+SUMMARY snippets=14 invalid=2
+gemara-version declared in docs: {'1.6.0': 12, 'v1.6.0': 2}
+== cue vet commands the docs tell users to run
+   4 cue vet
+   3 cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 my-catalog.yaml
+   2 cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 your-controls.yaml
+   2 cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 your-control-catalog.yaml
+   1 cue vet -c -d '#ThreatCatalog' github.com/gemaraproj/gemara@v1.6.0 your-threat-catalog.yaml
+   1 cue vet -c -d '#RiskCatalog' github.com/gemaraproj/gemara@v1.6.0 your-risk-catalog.yaml
+   1 cue vet -c -d '#Policy' github.com/gemaraproj/gemara@v1.6.0 your-policy.yaml
+   1 cue vet -c -d '#MappingDocument' github.com/gemaraproj/gemara@v1.6.0 your-mapping-document.yaml
+   1 cue vet -c -d '#MappingDocument' github.com/gemaraproj/gemara@v1.6.0 your-mapping-document-example.yaml
+   1 cue vet -c -d '#MappingDocument' github.com/gemaraproj/gemara@v1.6.0 mapping-document.yaml
+   1 cue vet -c -d '#GuidanceCatalog' github.com/gemaraproj/gemara@v1.6.0 your-guidance.yaml
+   1 cue vet -c -d '#CapabilityCatalog' github.com/gemaraproj/gemara@v1.6.0 your-capabilities.yaml
+== log: logs/docs-20261217-022020.log

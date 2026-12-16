@@ -1,0 +1,24 @@
+Thu Dec 17 02:28:19 IST 2026
+Python 3.14.6
+cue version v0.18.1
+== gemara-python 01b805f v0.1.0-29-g01b805f
+gemara-python SCHEMA_VERSION: 1.5.0
+ACCEPTS-INVALID gemara/test/test-data/bad-audit-log-evidence-neither.yaml (AuditLog)
+ACCEPTS-INVALID gemara/test/test-data/bad-audit-log-undeclared-criteria.yaml (AuditLog)
+ACCEPTS-INVALID gemara/test/test-data/bad-capability-invalid-group.yaml (CapabilityCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-control-invalid-group.yaml (ControlCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-enforcement-clear-failed.yaml (EnforcementLog)
+ACCEPTS-INVALID gemara/test/test-data/bad-evaluation-log-missing-start.yaml (EvaluationLog)
+ACCEPTS-INVALID gemara/test/test-data/bad-lexicon-duplicate-term-id.yaml (Lexicon)
+ACCEPTS-INVALID gemara/test/test-data/bad-lifecycle.yaml (GuidanceCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-mapping-no-target.yaml (MappingDocument)
+ACCEPTS-INVALID gemara/test/test-data/bad-no-groups.yaml (ControlCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-principle-invalid-group.yaml (PrincipleCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-risk-catalog-duplicate-rank.yaml (RiskCatalog)
+ACCEPTS-INVALID gemara/test/test-data/bad-threat-invalid-group.yaml (ThreatCatalog)
+Traceback (most recent call last):
+  File "/Users/varnit/gsoc/gemara-lab/py_check.py", line 16, in <module>
+    t = ((doc or {}).get("metadata") or {}).get("type") if isinstance(doc, dict) else None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+== log: logs/python-20261217-022819.log

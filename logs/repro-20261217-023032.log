@@ -1,0 +1,33 @@
+Thu Dec 17 02:30:32 IST 2026
+go version go1.27.5 darwin/arm64
+== input (gemara v1 fixture good-evaluation-log-unstarted.yaml)
+21:  result: Needs Review
+26:      entry-id: OSPS-AC-01.01
+28:    result: Not Run
+34:    steps-executed: 0
+37:      entry-id: OSPS-AC-01.02
+39:    result: Unknown
+47:      entry-id: OSPS-AC-01.03
+49:    result: Not Applicable
+57:      entry-id: OSPS-AC-01.04
+59:    result: Passed
+65:    steps-executed: 1
+== go-gemara v0.13.0 (3ef3eef): Load -> yaml.Marshal
+1158:	StepsExecuted int64 `json:"steps-executed,omitempty" yaml:"steps-executed,omitempty"`
+  OSPS-AC-01.01  Not Run         steps-executed: <absent>
+  OSPS-AC-01.02  Unknown         steps-executed: <absent>
+  OSPS-AC-01.03  Not Applicable  steps-executed: <absent>
+  OSPS-AC-01.04  Passed          steps-executed: 1
+error: pathspec 'main' did not match any file(s) known to git
+== go-gemara main (3ef3eef): Load -> yaml.Marshal
+1158:	StepsExecuted int64 `json:"steps-executed,omitempty" yaml:"steps-executed,omitempty"`
+  OSPS-AC-01.01  Not Run         steps-executed: <absent>
+  OSPS-AC-01.02  Unknown         steps-executed: <absent>
+  OSPS-AC-01.03  Not Applicable  steps-executed: <absent>
+  OSPS-AC-01.04  Passed          steps-executed: 1
+== gemara-python 01b805f: load -> model_dump
+  OSPS-AC-01.01  Not Run         steps-executed: 0
+  OSPS-AC-01.02  Unknown         steps-executed: <absent>
+  OSPS-AC-01.03  Not Applicable  steps-executed: <absent>
+  OSPS-AC-01.04  Passed          steps-executed: 1
+== log: logs/repro-20261217-023032.log
