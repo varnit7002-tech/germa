@@ -23,7 +23,7 @@ gemara v1.6.0, go-gemara v0.13.0 and main (3ef3eef), gemara-python 01b805f, Go 1
 | OSPS-AC-01.02 | Unknown | absent | absent | absent |
 | OSPS-AC-01.04 | Passed | `1` | `1` | `1` |
 
-Script and full log: https://github.com/varnit7002-tech/gemara-lab
+Script and full log: https://github.com/varnit7002-tech/germa
 
 ### Expected behavior
 An explicit `steps-executed: 0` is kept, as gemara-python does, so Not Run and Unknown stay distinct.
